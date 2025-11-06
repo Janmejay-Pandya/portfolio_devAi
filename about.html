@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Janmejay Pandya</title>
+    <!-- Tailwind CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <!-- Montserrat Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #FAFAFA;
+            color: #212121;
+        }
+
+        .primary-color {
+            color: #283593;
+        }
+
+        .secondary-color {
+            color: #64B5F6;
+        }
+
+        .accent-color {
+            color: #FFCA28;
+        }
+
+        .bg-primary {
+            background-color: #283593;
+        }
+
+        .hover-accent:hover {
+            color: #FFCA28;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-md">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <a href="index.html" class="text-2xl font-semibold primary-color">Janmejay Pandya</a>
+                <button id="mobile-menu-button" class="md:hidden text-gray-500 hover:text-gray-800 focus:outline-none">
+                    <i class="fas fa-bars fa-2x"></i>
+                </button>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="index.html" class="hover-accent">Home</a>
+                    <a href="about.html" class="hover-accent">About</a>
+                    <a href="projects.html" class="hover-accent">Projects</a>
+                    <a href="contact.html" class="hover-accent">Contact</a>
+                </div>
+            </div>
+            <!-- Mobile Menu (Hidden by default) -->
+            <div class="md:hidden hidden" id="mobile-menu">
+                <div class="flex flex-col items-center mt-4 space-y-4">
+                    <a href="index.html" class="hover-accent">Home</a>
+                    <a href="about.html" class="hover-accent">About</a>
+                    <a href="projects.html" class="hover-accent">Projects</a>
+                    <a href="contact.html" class="hover-accent">Contact</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto mt-12 px-6">
+
+        <!-- About Me Section -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-semibold primary-color mb-6 flex items-center">
+                <i class="fas fa-user mr-3"></i>About Me
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4MTgzODZ8MHwxfHNlYXJjaHwxfHxwZXJzb25hbHxlbnwwfHx8fDE3NjI0NDc3NDJ8MA&ixlib=rb-4.1.0&q=80&w=1080"
+                        alt="Janmejay Pandya" class="rounded-lg shadow-md" width="500" height="333">
+                </div>
+                <div>
+                    <p class="mb-4">
+                        Hello! My name is Janmejay Pandya, and I am a passionate and dedicated frontend developer with
+                        a keen eye for detail and a love for creating engaging and user-friendly web experiences.
+                    </p>
+                    <p class="mb-4">
+                        I specialize in crafting clean, efficient, and responsive web interfaces using HTML, CSS, and
+                        JavaScript. I thrive on challenges and am always eager to learn new technologies and
+                        techniques to enhance my skills.
+                    </p>
+                    <p>
+                        With a strong foundation in web development principles and a commitment to best practices, I
+                        strive to deliver high-quality solutions that meet and exceed expectations.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-semibold primary-color mb-6 flex items-center">
+                <i class="fas fa-tools mr-3"></i>Skills
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                    <h3 class="text-xl font-semibold mb-3">Technical Skills</h3>
+                    <ul class="list-disc list-inside">
+                        <li>HTML5</li>
+                        <li>CSS3 (Tailwind CSS)</li>
+                        <li>JavaScript (ES6+)</li>
+                        <li>Responsive Design</li>
+                        <li>DOM Manipulation</li>
+                        <li>Version Control (Git)</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-3">Soft Skills</h3>
+                    <ul class="list-disc list-inside">
+                        <li>Problem Solving</li>
+                        <li>Communication</li>
+                        <li>Teamwork</li>
+                        <li>Time Management</li>
+                        <li>Adaptability</li>
+                        <li>Attention to Detail</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-semibold primary-color mb-6 flex items-center">
+                <i class="fas fa-briefcase mr-3"></i>Experience
+            </h2>
+            <div>
+                <h3 class="text-xl font-semibold mb-3">Work History</h3>
+                <div class="mb-4">
+                    <p class="font-semibold">Frontend Developer - ABC Company (2020-2023)</p>
+                    <p class="text-gray-600">Developed and maintained responsive web applications using HTML, CSS,
+                        and JavaScript.</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-3">Education</h3>
+                    <p class="font-semibold">Bachelor of Science in Computer Science - XYZ University (2016-2020)</p>
+                    <p class="text-gray-600">Relevant coursework included data structures, algorithms, and web
+                        development.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 py-4 mt-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2024 Janmejay Pandya. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+
+</html>

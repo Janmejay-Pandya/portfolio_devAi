@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Janmejay Pandya</title>
+    <!-- Tailwind CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <!-- Montserrat Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #FAFAFA;
+            color: #212121;
+        }
+
+        .primary-color {
+            color: #283593;
+        }
+
+        .secondary-color {
+            color: #64B5F6;
+        }
+
+        .accent-color {
+            color: #FFCA28;
+        }
+
+        .bg-primary {
+            background-color: #283593;
+        }
+
+        .bg-secondary {
+            background-color: #64B5F6;
+        }
+
+        .bg-accent {
+            background-color: #FFCA28;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-md">
+        <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="text-xl font-semibold primary-color">Janmejay Pandya</div>
+            <button id="mobile-menu-button" class="md:hidden text-gray-500 hover:text-gray-800 focus:outline-none">
+                <i class="fas fa-bars fa-2x"></i>
+            </button>
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="hover:text-gray-500">Home</a>
+                <a href="about.html" class="hover:text-gray-500">About</a>
+                <a href="projects.html" class="hover:text-gray-500">Projects</a>
+                <a href="contact.html" class="font-semibold hover:text-gray-500">Contact</a>
+            </div>
+        </nav>
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-50 py-4 px-6">
+            <a href="index.html" class="block py-2 hover:text-gray-500">Home</a>
+            <a href="about.html" class="block py-2 hover:text-gray-500">About</a>
+            <a href="projects.html" class="block py-2 hover:text-gray-500">Projects</a>
+            <a href="contact.html" class="block py-2 font-semibold hover:text-gray-500">Contact</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto mt-12 px-6">
+        <!-- Contact Section -->
+        <section id="contact" class="py-12">
+            <h2 class="text-3xl font-semibold primary-color mb-6">Contact Me</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Contact Form -->
+                <div>
+                    <form id="contactForm" class="bg-white shadow-md rounded px-8 pt-6 pb-8 mb-4">
+                        <div class="mb-4">
+                            <label class="block text-gray-700 text-sm font-bold mb-2" for="name">
+                                Name
+                            </label>
+                            <input
+                                class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
+                                id="name" type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-gray-700 text-sm font-bold mb-2" for="email">
+                                Email
+                            </label>
+                            <input
+                                class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
+                                id="email" type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-gray-700 text-sm font-bold mb-2" for="message">
+                                Message
+                            </label>
+                            <textarea
+                                class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
+                                id="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <button
+                                class="bg-primary hover:bg-indigo-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline"
+                                type="submit">
+                                Send Message
+                            </button>
+                            <p id="form-status" class="text-sm font-semibold"></p>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div>
+                    <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4MTgzODZ8MHwxfHNlYXJjaHwxfHxwZXJzb25hbHxlbnwwfHx8fDE3NjI0NDc3NDJ8MA&ixlib=rb-4.1.0&q=80&w=1080"
+                        alt="Contact Image" width="500" height="333" class="rounded-lg mb-4">
+                    <p class="mb-4">Feel free to reach out to me with any questions or opportunities!</p>
+                    <div class="mb-2">
+                        <i class="fas fa-envelope mr-2 secondary-color"></i>
+                        <a href="mailto:janmejay.pandya@example.com"
+                            class="hover:text-indigo-500">janmejay.pandya@example.com</a>
+                    </div>
+                    <div class="mb-2">
+                        <i class="fas fa-phone mr-2 secondary-color"></i>
+                        <a href="tel:+15551234567" class="hover:text-indigo-500">+1 (555) 123-4567</a>
+                    </div>
+                    <div>
+                        <a href="#" class="text-gray-500 hover:text-indigo-500 mr-4" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin fa-2x"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-indigo-500 mr-4" aria-label="GitHub">
+                            <i class="fab fa-github fa-2x"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-indigo-500" aria-label="Twitter">
+                            <i class="fab fa-twitter fa-2x"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-6 mt-12">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2024 Janmejay Pandya. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Form Validation and Submission
+        document.getElementById('contactForm').addEventListener('submit', function (event) {
+            event.preventDefault();
+
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const message = document.getElementById('message').value.trim();
+            const status = document.getElementById('form-status');
+
+            if (!name || !email || !message) {
+                status.textContent = 'Please fill in all fields.';
+                status.className = 'text-red-500 text-sm font-semibold';
+                return;
+            }
+
+            if (!isValidEmail(email)) {
+                status.textContent = 'Please enter a valid email address.';
+                status.className = 'text-red-500 text-sm font-semibold';
+                return;
+            }
+
+            status.textContent = 'Sending...';
+            status.className = 'text-gray-500 text-sm font-semibold';
+
+            // Simulate form submission (replace with actual submission logic)
+            setTimeout(() => {
+                status.textContent = 'Message sent successfully!';
+                status.className = 'text-green-500 text-sm font-semibold';
+                document.getElementById('contactForm').reset();
+            }, 2000);
+        });
+
+        function isValidEmail(email) {
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return emailRegex.test(email);
+        }
+    </script>
+</body>
+
+</html>

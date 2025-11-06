@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Janmejay Pandya - Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <!-- Montserrat Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #FAFAFA;
+            color: #212121;
+        }
+
+        .primary-color {
+            color: #283593;
+        }
+
+        .secondary-color {
+            color: #64B5F6;
+        }
+
+        .accent-color {
+            color: #FFCA28;
+        }
+
+        .bg-primary {
+            background-color: #283593;
+        }
+
+        .bg-secondary {
+            background-color: #64B5F6;
+        }
+
+        .bg-accent {
+            background-color: #FFCA28;
+        }
+    </style>
+</head>
+
+<body class="antialiased">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex items-center justify-between">
+                <div class="text-xl font-semibold primary-color">
+                    <a href="/">Janmejay Pandya</a>
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="#projects" class="hover:text-gray-500">Projects</a>
+                    <a href="about.html" class="hover:text-gray-500">About</a>
+                    <a href="contact.html" class="hover:text-gray-500">Contact</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-700 hover:text-gray-900 focus:outline-none">
+                        <i class="fas fa-bars fa-2x"></i>
+                    </button>
+                </div>
+            </div>
+            <!-- Mobile Menu -->
+            <div class="md:hidden hidden" id="mobile-menu">
+                <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                    <a href="#projects"
+                        class="hover:bg-gray-200 text-gray-700 block px-3 py-2 rounded-md text-base font-medium">Projects</a>
+                    <a href="about.html"
+                        class="hover:bg-gray-200 text-gray-700 block px-3 py-2 rounded-md text-base font-medium">About</a>
+                    <a href="contact.html"
+                        class="hover:bg-gray-200 text-gray-700 block px-3 py-2 rounded-md text-base font-medium">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="bg-secondary py-20 text-white text-center">
+        <div class="container mx-auto">
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4MTgzODZ8MHwxfHNlYXJjaHwxfHxwZXJzb25hbHxlbnwwfHx8fDE3NjI0NDc3NDJ8MA&ixlib=rb-4.1.0&q=80&w=1080"
+                alt="Janmejay Pandya" class="rounded-full w-32 h-32 mx-auto mb-4">
+            <h1 class="text-5xl font-bold mb-4">Janmejay Pandya</h1>
+            <p class="text-xl mb-8">Frontend Developer | UI/UX Enthusiast | Problem Solver</p>
+            <a href="contact.html" class="bg-accent text-primary font-semibold py-3 px-8 rounded-full hover:bg-amber-400">
+                <i class="fas fa-envelope mr-2"></i> Contact Me
+            </a>
+        </div>
+    </header>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-16">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-semibold primary-color mb-8 text-center">
+                <i class="fas fa-laptop-code mr-2"></i> Featured Projects
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1545665277-5937489579f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4MTgzODZ8MHwxfHNlYXJjaHwxfHxwb3J0Zm9saW98ZW58MHx8fHwxNzYyNDQ3NzQxfDA&ixlib=rb-4.1.0&q=80&w=1080"
+                        alt="Project 1" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="text-xl font-semibold mb-2">Project Title 1</h3>
+                        <p class="text-gray-700">Short description of Project 1. This project showcases my skills in
+                            responsive design and user interaction.</p>
+                        <a href="#" class="text-secondary hover:text-blue-700 mt-4 inline-block">
+                            <i class="fas fa-link mr-1"></i> Learn More
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4MTgzODZ8MHwxfHNlYXJjaHwyfHxwb3J0Zm9saW98ZW58MHx8fHwxNzYyNDQ3NzQxfDA&ixlib=rb-4.1.0&q=80&w=1080"
+                        alt="Project 2" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="text-xl font-semibold mb-2">Project Title 2</h3>
+                        <p class="text-gray-700">Short description of Project 2. This project demonstrates my ability
+                            to create dynamic web applications.</p>
+                        <a href="#" class="text-secondary hover:text-blue-700 mt-4 inline-block">
+                            <i class="fas fa-link mr-1"></i> Learn More
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4MTgzODZ8MHwxfHNlYXJjaHwzfHxwb3J0Zm9saW98ZW58MHx8fHwxNzYyNDQ3NzQxfDA&ixlib=rb-4.1.0&q=80&w=1080"
+                        alt="Project 3" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="text-xl font-semibold mb-2">Project Title 3</h3>
+                        <p class="text-gray-700">Short description of Project 3. This project highlights my skills in
+                            front-end development and user experience design.</p>
+                        <a href="#" class="text-secondary hover:text-blue-700 mt-4 inline-block">
+                            <i class="fas fa-link mr-1"></i> Learn More
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-semibold primary-color mb-8 text-center">
+                <i class="fas fa-user mr-2"></i> About Me
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1562093772-c36f2d77edc3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4MTgzODZ8MHwxfHNlYXJjaHwyfHxwZXJzb25hbHxlbnwwfHx8fDE3NjI0NDc3NDJ8MA&ixlib=rb-4.1.0&q=80&w=1080"
+                        alt="About Me" class="rounded-lg shadow-md">
+                </div>
+                <div>
+                    <p class="text-lg mb-4">
+                        Hello! I'm Janmejay Pandya, a passionate frontend developer with a keen eye for design and a
+                        love for creating engaging user experiences.
+                    </p>
+                    <p class="text-lg mb-4">
+                        I specialize in building responsive and interactive web interfaces using HTML, CSS, and
+                        JavaScript. My goal is to craft visually appealing and user-friendly websites that meet the
+                        needs of my clients.
+                    </p>
+                    <p class="text-lg">
+                        Skills: HTML5, CSS3, JavaScript, Tailwind CSS, Responsive Design, UI/UX Design
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Information Section -->
+    <section id="contact" class="py-16">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-semibold primary-color mb-8 text-center">
+                <i class="fas fa-envelope mr-2"></i> Contact Information
+            </h2>
+            <div class="text-center">
+                <p class="text-lg mb-4">
+                    Feel free to reach out to me for any inquiries or collaboration opportunities.
+                </p>
+                <p class="text-lg mb-2">
+                    <i class="fas fa-envelope mr-2"></i> Email: <a href="mailto:janmejay@example.com"
+                        class="text-secondary hover:text-blue-700">janmejay@example.com</a>
+                </p>
+                <p class="text-lg">
+                    <i class="fas fa-phone mr-2"></i> Phone: (Optional) +1 123-456-7890
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary py-8 text-white text-center">
+        <p>&copy; 2024 Janmejay Pandya. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+
+</html>
